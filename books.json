@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "catalogId": "zentra-main-catalog",
   "catalogName": "Zentra Books",
-  "lastUpdated": "2026-11-22",
+  "lastUpdated": "2026-12-04",
   "defaultLanguage": "en",
   "supportedLanguages": [
     "English",
@@ -1242,6 +1242,24 @@
       "photoUrl": "https://books-zentra.netlify.app/authors/author_kashmir_shaivism_tradition.webp",
       "profileUrl": null,
       "metadataStatus": "partially_verified"
+    },
+    {
+      "id": "author_rob_fitzpatrick",
+      "name": "Rob Fitzpatrick",
+      "sortName": "Fitzpatrick, Rob",
+      "bio": "Rob Fitzpatrick is a tech entrepreneur, educator and author known for practical handbooks on customer development, workshops and nonfiction writing, including The Mom Test.",
+      "photoUrl": "https://books-zentra.netlify.app/authors/author_rob_fitzpatrick.webp",
+      "profileUrl": "https://books.google.com/books/about/The_Mom_Test.html?id=ET4cnwEACAAJ",
+      "metadataStatus": "verified_bio"
+    },
+    {
+      "id": "author_daniel_kahneman",
+      "name": "Daniel Kahneman",
+      "sortName": "Kahneman, Daniel",
+      "bio": "Daniel Kahneman (1934–2024) was an Israeli-American psychologist and Nobel laureate in Economic Sciences renowned for his pioneering research on judgment, decision-making, heuristics and behavioral economics.",
+      "photoUrl": "https://books-zentra.netlify.app/authors/author_daniel_kahneman.webp",
+      "profileUrl": "https://books.google.com/books/about/Thinking_Fast_and_Slow.html?id=AV9x8XakdV0C",
+      "metadataStatus": "verified_bio"
     }
   ],
   "categories": [
@@ -1342,7 +1360,8 @@
         "the-inner-game-of-tennis",
         "the-mountain-is-you",
         "the-practicing-mind",
-        "understanding-human-nature"
+        "understanding-human-nature",
+        "thinking-fast-and-slow"
       ]
     },
     {
@@ -1376,7 +1395,9 @@
         "the-lean-startup",
         "the-one-thing-hi",
         "the-war-of-art",
-        "before-you-quit-your-job"
+        "before-you-quit-your-job",
+        "the-mom-test",
+        "the-mom-test-summary"
       ]
     },
     {
@@ -10773,6 +10794,198 @@
       ],
       "metadataStatus": "partially_verified",
       "metadataSources": []
+    },
+    {
+      "id": "the-mom-test",
+      "title": "The Mom Test",
+      "subtitle": "How to Talk to Customers & Learn if Your Business Is a Good Idea When Everyone Is Lying to You",
+      "authorIds": [
+        "author_rob_fitzpatrick"
+      ],
+      "primaryAuthorId": "author_rob_fitzpatrick",
+      "categoryId": "productivity-business",
+      "category": "Productivity & Business",
+      "language": "English",
+      "cover": {
+        "url": "https://books-zentra.netlify.app/productivity-business/the-mom-test.webp",
+        "provider": "Netlify",
+        "status": "available",
+        "editionMatchConfirmed": true
+      },
+      "pdf": {
+        "provider": "Netlify",
+        "sourceUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test.pdf",
+        "readerUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test.pdf",
+        "downloadUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test.pdf",
+        "accessStatus": "public",
+        "requiresPublicLinkAccess": false
+      },
+      "description": "Rob Fitzpatrick offers a practical guide for founders and product builders on running honest customer conversations without getting misled by polite compliments. Instead of pitching an idea and asking whether people like it, he teaches asking about their past behavior, real problems and concrete commitments.",
+      "summary": {
+        "short": "Rob Fitzpatrick offers a practical guide for founders and product builders on running honest customer conversations without getting misled by polite compliments. Instead of pitching an idea and asking whether people like it, he teaches asking about their past behavior, real problems and concrete commitments.",
+        "keyTakeaways": [
+          "Talk about the customer's life and workflow instead of pitching your idea",
+          "ask about concrete past behavior rather than hypothetical future promises",
+          "deflect compliments and look for real commitments of time, reputation or money",
+          "talk less and listen more during customer discovery interviews."
+        ],
+        "chapterSummaries": [],
+        "summaryStatus": "editorial_summary"
+      },
+      "tags": [
+        "Startups",
+        "Customer Discovery",
+        "Product Management",
+        "Entrepreneurship"
+      ],
+      "metadata": {
+        "isbn": "9781492180746",
+        "pageCount": 136,
+        "publicationYear": 2013,
+        "publisher": "Robfitz Ltd",
+        "editionMatchConfirmed": false,
+        "referenceEditionOnly": true
+      },
+      "availability": {
+        "online": true,
+        "offlineDownload": true
+      },
+      "featured": false,
+      "popular": false,
+      "relatedBookIds": [
+        "the-mom-test-summary"
+      ],
+      "metadataStatus": "verified",
+      "metadataSources": [
+        "https://books.google.com/books/about/The_Mom_Test.html?id=ET4cnwEACAAJ"
+      ]
+    },
+    {
+      "id": "the-mom-test-summary",
+      "title": "The Mom Test (Summary)",
+      "subtitle": "Quick Guide to Customer Discovery & Honest Feedback",
+      "authorIds": [
+        "author_rob_fitzpatrick"
+      ],
+      "primaryAuthorId": "author_rob_fitzpatrick",
+      "categoryId": "productivity-business",
+      "category": "Productivity & Business",
+      "language": "English",
+      "cover": {
+        "url": "https://books-zentra.netlify.app/productivity-business/the-mom-test-summary.webp",
+        "provider": "Netlify",
+        "status": "available",
+        "editionMatchConfirmed": true
+      },
+      "pdf": {
+        "provider": "Netlify",
+        "sourceUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test-summary.pdf",
+        "readerUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test-summary.pdf",
+        "downloadUrl": "https://books-zentra.netlify.app/productivity-business/the-mom-test-summary.pdf",
+        "accessStatus": "public",
+        "requiresPublicLinkAccess": false
+      },
+      "description": "A concise summary edition of Rob Fitzpatrick's The Mom Test, distilling its core rules for customer discovery: talk about the customer's life instead of your idea, ask about specifics in the past rather than future hypotheticals, and look for real commitments over polite compliments.",
+      "summary": {
+        "short": "A concise summary edition of Rob Fitzpatrick's The Mom Test, distilling its core rules for customer discovery: talk about the customer's life instead of your idea, ask about specifics in the past rather than future hypotheticals, and look for real commitments over polite compliments.",
+        "keyTakeaways": [
+          "Avoid leading questions like 'Would you buy this?' that trigger polite lies",
+          "anchor customer interviews in past actions and existing workarounds",
+          "use this summary as a quick refresher before customer interviews alongside the full book."
+        ],
+        "chapterSummaries": [],
+        "summaryStatus": "editorial_summary"
+      },
+      "tags": [
+        "Startups",
+        "Customer Discovery",
+        "Product Management",
+        "Summary"
+      ],
+      "metadata": {
+        "isbn": null,
+        "pageCount": null,
+        "publicationYear": 2013,
+        "publisher": null,
+        "editionMatchConfirmed": false,
+        "referenceEditionOnly": true
+      },
+      "availability": {
+        "online": true,
+        "offlineDownload": true
+      },
+      "featured": false,
+      "popular": false,
+      "relatedBookIds": [
+        "the-mom-test"
+      ],
+      "metadataStatus": "partially_verified",
+      "metadataSources": [
+        "https://books.google.com/books/about/The_Mom_Test.html?id=ET4cnwEACAAJ"
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow",
+      "title": "Thinking, Fast and Slow",
+      "subtitle": null,
+      "authorIds": [
+        "author_daniel_kahneman"
+      ],
+      "primaryAuthorId": "author_daniel_kahneman",
+      "categoryId": "psychology-mindset",
+      "category": "Psychology & Mindset",
+      "language": "English",
+      "cover": {
+        "url": "https://books-zentra.netlify.app/psychology-mindset/thinking-fast-and-slow.webp",
+        "provider": "Netlify",
+        "status": "available",
+        "editionMatchConfirmed": true
+      },
+      "pdf": {
+        "provider": "Netlify",
+        "sourceUrl": "https://books-zentra.netlify.app/psychology-mindset/thinking-fast-and-slow.pdf",
+        "readerUrl": "https://books-zentra.netlify.app/psychology-mindset/thinking-fast-and-slow.pdf",
+        "downloadUrl": "https://books-zentra.netlify.app/psychology-mindset/thinking-fast-and-slow.pdf",
+        "accessStatus": "public",
+        "requiresPublicLinkAccess": false
+      },
+      "description": "Nobel laureate Daniel Kahneman explores the two systems that shape human thought: System 1, which is fast, intuitive and automatic, and System 2, which is slower, deliberate and analytical. Drawing on decades of behavioral research, he explains cognitive biases, heuristics, loss aversion and how to make clearer decisions.",
+      "summary": {
+        "short": "Nobel laureate Daniel Kahneman explores the two systems that shape human thought: System 1, which is fast, intuitive and automatic, and System 2, which is slower, deliberate and analytical. Drawing on decades of behavioral research, he explains cognitive biases, heuristics, loss aversion and how to make clearer decisions.",
+        "keyTakeaways": [
+          "Distinguish fast, intuitive System 1 judgments from deliberate System 2 analysis",
+          "recognize common cognitive biases such as anchoring, availability and overconfidence",
+          "understand loss aversion and how framing shapes everyday choices",
+          "engage slower analytical thinking before making high-stakes decisions."
+        ],
+        "chapterSummaries": [],
+        "summaryStatus": "editorial_summary"
+      },
+      "tags": [
+        "Psychology",
+        "Behavioral Economics",
+        "Decision Making",
+        "Cognitive Biases"
+      ],
+      "metadata": {
+        "isbn": "9780141033570",
+        "pageCount": 499,
+        "publicationYear": 2011,
+        "publisher": "Farrar, Straus and Giroux",
+        "editionMatchConfirmed": false,
+        "referenceEditionOnly": true
+      },
+      "availability": {
+        "online": true,
+        "offlineDownload": true
+      },
+      "featured": false,
+      "popular": false,
+      "relatedBookIds": [],
+      "metadataStatus": "verified",
+      "metadataSources": [
+        "https://books.google.com/books/about/Thinking_Fast_and_Slow.html?id=AV9x8XakdV0C"
+      ]
     }
   ],
   "catalogNotes": [
