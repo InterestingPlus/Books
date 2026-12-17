@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="emeraldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded app tile background -->
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="url(#bgGrad)" />
+
+  <!-- Subtle inner border highlight -->
+  <rect x="14" y="14" width="484" height="484" rx="98" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="4" />
+
+  <!-- Academic shield / open book silhouette -->
+  <path
+    d="M112 162 C112 138 130 124 156 128 L244 144 C252 146 260 146 268 144 L356 128 C382 124 400 138 400 162 L400 326 C400 344 386 356 368 354 L268 340 C260 339 252 339 244 340 L144 354 C126 356 112 344 112 326 Z"
+    fill="#ffffff"
+    fill-opacity="0.12"
+    stroke="#ffffff"
+    stroke-opacity="0.28"
+    stroke-width="6"
+  />
+  <!-- Center spine line -->
+  <line x1="256" y1="148" x2="256" y2="338" stroke="#ffffff" stroke-opacity="0.28" stroke-width="5" stroke-linecap="round" />
+
+  <!-- Bold C27 Monogram -->
+  <text
+    x="256"
+    y="264"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif"
+    font-weight="800"
+    font-size="144"
+    letter-spacing="-4"
+    fill="#ffffff"
+  >
+    C27
+  </text>
+
+  <!-- CMAT pill ribbon -->
+  <rect x="146" y="294" width="220" height="52" rx="26" fill="#0f172a" fill-opacity="0.72" stroke="url(#goldAccent)" stroke-width="3" />
+  <text
+    x="256"
+    y="328"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif"
+    font-weight="800"
+    font-size="25"
+    letter-spacing="4"
+    fill="#fde68a"
+  >
+    CMAT 2027
+  </text>
+
+  <!-- Top-right achievement check badge -->
+  <circle cx="388" cy="128" r="46" fill="url(#emeraldGlow)" stroke="#0f172a" stroke-width="8" />
+  <path
+    d="M368 129 L382 143 L410 113"
+    fill="none"
+    stroke="#064e3b"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
